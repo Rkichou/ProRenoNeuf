@@ -10,6 +10,7 @@ import { ProcessSection } from './components/sections/ProcessSection';
 import { ContactSection } from './components/sections/ContactSection';
 import { TestimonialsSection } from './components/sections/TestimonialsSection';
 import { LocationSection } from './components/sections/LocationSection';
+import { AnalyticsConsent } from './components/layout/AnalyticsConsent';
 
 export default function App() {
   return (
@@ -27,6 +28,7 @@ export default function App() {
         <ContactSection />
       </main>
       <Footer />
+      <AnalyticsConsent />
     </>
   );
 }

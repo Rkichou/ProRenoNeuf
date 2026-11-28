@@ -1,0 +1,9 @@
+.analytics-preferences { padding-top:0; padding-bottom:20px; }
+.analytics-preferences button { padding:8px 0; min-height:44px; border:0; background:none; color:#874526; font-size:12px; text-decoration:underline; }
+.analytics-consent { position:fixed; bottom:16px; left:16px; right:16px; z-index:100; display:flex; align-items:center; gap:24px; max-width:980px; margin:auto; padding:24px; background:#faf9f6; color:#142e38; border:1px solid #142e3840; border-radius:6px; box-shadow:0 8px 40px #142e3830; max-height:calc(100dvh - 32px); overflow:auto; }
+.analytics-consent h2 { font-size:20px; letter-spacing:-.5px; }
+.analytics-consent p { font-size:13px; line-height:1.7; margin:10px 0 0; }
+.analytics-consent-actions { display:flex; gap:12px; flex-shrink:0; }
+.analytics-consent-actions button { min-height:44px; padding:12px 18px; border:1px solid #142e38; border-radius:3px; background:#142e38; color:#fff; }
+.analytics-consent-actions button:hover { background:#874526; }
+@media(max-width:650px) { .analytics-consent { flex-direction:column; align-items:stretch; gap:16px; padding:20px; }.analytics-consent-actions button { flex:1; } }
